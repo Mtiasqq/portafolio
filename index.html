@@ -1,1 +1,361 @@
-<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Portafolio Fabrizio Diaz Espinoza</title><style>body{margin:0;min-height:100vh;display:grid;place-content:center;background:#b3261e;color:#f3e8d8;font:20px/1.4 Arial,sans-serif;text-align:center}</style></head><body><p>Portafolio de arquitectura<br>Fabrizio Diaz Espinoza</p><p>Muy pronto</p></body></html>
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Fabrizio Diaz Espinoza, portafolio de arquitectura</title>
+<meta name="description" content="Portafolio de Fabrizio Diaz Espinoza, estudiante de Arquitectura en la UPN, Lima: Re-Activa Wiese, VÓRTICE (2.º lugar en Expoproyectos) y Casa Wayra.">
+<meta property="og:type" content="website"><meta property="og:locale" content="es_PE"><meta property="og:title" content="Fabrizio Diaz Espinoza, portafolio de arquitectura"><meta property="og:description" content="Re-Activa Wiese, VÓRTICE y Casa Wayra: tres proyectos de taller, con láminas, paneles y detalles en PDF."><meta property="og:url" content="https://mtiasqq.github.io/portafolio/"><meta property="og:image" content="https://mtiasqq.github.io/portafolio/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://mtiasqq.github.io/portafolio/"><meta name="theme-color" content="#b3261e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23b3261e'/%3E%3Cpath d='M6 7h3v18H6zM12 7h6v18h-6zM21 7h2v18h-2zM25.5 7h1v18h-1z' fill='%23f3e8d8'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
+<style>
+:root{color-scheme:light;--cr:#f3e8d8;--du:#e9cfb4;--ro:#b3261e;--ox:#5e1512;--ti:#1d0a0b;--m:clamp(18px,2.9vw,56px);--s:cubic-bezier(.23,1,.32,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:0}html.sua{scroll-behavior:smooth}
+body{margin:0;background:var(--cr);color:var(--ti);font:17px/1.52 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+img,svg,canvas{display:block;max-width:100%}
+h1,h2,h3,p,figure,dl,dd,ul{margin:0;padding:0}
+a{color:inherit;text-underline-offset:3px}
+button{font:inherit;color:inherit}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+h2{font-size:clamp(25px,2.5vw,40px);font-weight:700;line-height:1.1;letter-spacing:-.012em;text-wrap:balance}
+h2+p{margin-top:12px;max-width:52ch}
+dl{display:grid;align-content:start;grid-template-columns:88px minmax(0,1fr);gap:5px 14px;font-size:15.5px;line-height:1.4}
+dt{opacity:.9}
+:focus-visible{outline:3px solid var(--ro);outline-offset:3px}
+.rojo :focus-visible,.noche :focus-visible{outline-color:var(--cr)}
+
+/* portada */
+#portada{position:relative;height:100svh;min-height:540px;background:var(--ro);color:var(--cr);overflow:hidden}
+#portada .ti{position:absolute;left:var(--m);right:var(--m);top:var(--m);width:calc(100% - 2*var(--m));fill:var(--cr)}
+#portada .cap{position:absolute;bottom:0;left:50%;height:calc(100svh - var(--m)*.6);min-height:calc(100vw*.507);width:auto;max-width:none;transform:translateX(-47.6%)}
+#portada p{position:absolute;top:calc(var(--m) + (100vw - 2*var(--m))*.0889 + 22px);left:var(--m);font-size:15.5px;line-height:1.38}
+#portada p+p{left:auto;right:var(--m);text-align:right}
+#portada .mov{display:none}
+
+/* alzados */
+#proyectos{padding:clamp(48px,6vw,104px) var(--m) clamp(56px,6vw,96px)}
+.perfil{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px 6vw}
+.perfil p:first-child{font-size:clamp(20px,1.9vw,31px);line-height:1.34;letter-spacing:-.006em;text-wrap:pretty}
+.fila{--k:calc((100vw - 2*var(--m))/232);display:flex;justify-content:space-between;align-items:flex-end;margin-top:clamp(36px,5vw,84px);border-bottom:2px solid var(--ti)}
+.fila a{display:block;width:calc(var(--w)*var(--k));margin-bottom:calc(var(--k)*-1)}
+.fila img{width:100%;height:auto;transition:transform .3s var(--s);transform-origin:50% 97%}
+.pies{display:grid;grid-template-columns:134fr 60fr 38fr;gap:20px 0;margin-top:26px;font-size:15.5px;line-height:1.4}
+.pies p{max-width:36ch}.pies p:last-child{text-align:right}.pies b{display:block;font-size:19px;line-height:1.25}
+@media(hover:hover) and (pointer:fine){.fila a:hover img{transform:scale(1.025)}}
+.fila .nom{display:none}
+
+/* maquetas de los tres proyectos */
+#proyectos{padding-inline:0;padding-bottom:0}#proyectos>.perfil{padding-inline:var(--m)}
+.acc{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.bt{display:inline-flex;align-items:center;min-height:50px;padding:8px 20px;background:var(--ro);color:var(--cr);border:2px solid var(--ro);font-weight:700;font-size:16.5px;line-height:1.2;text-decoration:none;cursor:pointer;transition:transform .16s var(--s),background .16s,color .16s}
+.bt:active{transform:scale(.97)}.bt.cl{background:none;color:var(--ro)}.bt.cr{background:var(--cr);border-color:var(--cr);color:var(--ro)}.bt.li{background:none;border-color:var(--cr);color:var(--cr)}
+@media(hover:hover) and (pointer:fine){.bt:hover{background:var(--ti);border-color:var(--ti)}.bt.cl:hover,.bt.cr:hover,.bt.li:hover{color:var(--cr)}.maq a:hover img{transform:translateY(-8px)}}
+.maq{display:grid;grid-template-columns:1.62fr 1.32fr .78fr;grid-template-rows:auto auto;gap:0 2.4vw;background:linear-gradient(#0000 0 15%,var(--du) 15%);margin-top:clamp(30px,4vw,64px);padding:0 var(--m) clamp(28px,3.4vw,54px)}
+.maq a{display:grid;grid-row:span 2;grid-template-rows:subgrid;text-decoration:none}.maq img{align-self:end;width:100%;height:auto;transition:transform .35s var(--s)}
+.maq .ti{display:block;height:clamp(17px,1.72vw,31px);width:auto;max-width:100%;fill:var(--ro);margin:22px 0 10px}
+.maq p{font-size:clamp(15px,1.12vw,18px);line-height:1.42}.maq em{display:inline-block;font-style:normal;font-weight:700;background:var(--ro);color:var(--cr);padding:4px 10px;margin-top:8px}
+
+/* de hoy a la propuesta, a pantalla completa */
+.antes{position:relative;height:340svh;background:var(--ti)}
+.pin{position:sticky;top:0;height:100svh;overflow:hidden}
+.pin canvas,.pin>img{position:absolute;inset:0;width:100%;height:100%;max-width:none}.pin>img{object-fit:cover;object-position:46% 0}
+.js .pin>img{opacity:0}
+.rot{position:absolute;left:0;bottom:0;width:min(620px,100%);padding:26px var(--m) 28px;background:var(--ti);color:var(--cr);transition:background .45s}
+.rot[data-e="1"]{background:var(--ro)}
+.rot .cam{display:grid}.rot .cam>*{grid-area:1/1;transition:opacity .28s,transform .5s var(--s)}
+.rot[data-e="0"] .cam>:last-child{opacity:0;transform:translateY(16px)}.rot[data-e="1"] .cam>:first-child{opacity:0;transform:translateY(-16px)}
+.rot h2{font-size:clamp(36px,4.5vw,74px);line-height:1;font-weight:850;font-stretch:112%;letter-spacing:-.022em}
+.rot .cam p{margin-top:12px;font-size:clamp(16px,1.25vw,19px);line-height:1.42}
+.pro{display:flex;align-items:center;gap:4px;height:22px;margin:16px 0 14px}.pro s{width:3px;height:15px;background:var(--cr);opacity:.36;transition:width .2s var(--s),opacity .2s}.pro s.on{width:11px;opacity:1}
+.tog{display:flex;gap:8px;flex-wrap:wrap}.tog button{min-height:48px;padding:6px 20px;border:2px solid var(--cr);background:none;color:var(--cr);font-weight:700;cursor:pointer;transition:background .18s,color .18s}.tog button[aria-pressed=true]{background:var(--cr);color:var(--ti)}
+.baja{position:absolute;left:50%;top:24px;transform:translateX(-50%);background:var(--cr);color:var(--ti);font-weight:700;padding:11px 18px;white-space:nowrap;transition:opacity .3s}.rot[data-e="1"]~.baja,.baja.no{opacity:0}
+.pro s,.pro{pointer-events:none}
+
+/* documentos de cada proyecto */
+.docu{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:30px 5vw;align-items:center}
+.docu .lam.a1{padding:0;justify-content:flex-end}.docu .lam.a1 button{width:min(48%,440px);box-shadow:0 10px 36px #1d0a0b2e}
+.cab.con{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px 40px}.cab.con .acc{margin:0}
+
+/* aperturas */
+.abre{position:relative;overflow:hidden}
+.rojo{background:var(--ro);color:var(--cr)}
+.noche{background:var(--ox);color:var(--cr)}
+.arena{background:var(--du)}
+.wi{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);min-height:100svh}
+.wi .txt{padding:var(--m) 3vw 110px var(--m);display:flex;flex-direction:column;gap:30px}
+.wi .ti{width:100%;fill:currentColor}.wi .ti+.ti{margin-top:1vw;width:61.7%}
+.wi .txt p{max-width:46ch}
+.wi dl{margin-top:auto}
+.tiras{display:grid;grid-template-columns:84fr 62fr 119fr;gap:min(1vw,14px)}
+.tiras img{width:100%;height:100%;object-fit:cover}
+.vo{height:calc(52.6vw + max(0px,(1280px - 100vw)*.34))}
+.vo .ti{position:absolute;left:var(--m);top:calc(var(--m)*.55);width:calc(100% - 2*var(--m));fill:var(--ro)}
+.vo .fig{position:absolute;right:0;bottom:0;width:100%;height:auto;max-width:none}
+.vo .txt{position:absolute;left:var(--m);top:calc(var(--m)*.55 + (100vw - 2*var(--m))*.1626 + 2vw);display:grid;grid-template-columns:minmax(0,17.2vw) minmax(0,22.4vw);gap:1.8vw;font-size:clamp(13.5px,1.05vw,18px);line-height:1.42}
+.vo dl{font-size:inherit;grid-template-columns:58px minmax(0,1fr);gap:2px 10px}
+.premio{position:absolute;right:var(--m);bottom:2.6vw;font-size:clamp(14px,1.1vw,19px);background:var(--ro);color:var(--cr);padding:13px 18px 12px;text-align:center;line-height:1.3}
+.premio b{display:block;font-size:1.75em;line-height:1.1}
+.ya .ti{top:calc(var(--m)*.9)}
+.ya .txt{top:calc(var(--m)*.9 + (100vw - 2*var(--m))*.0852 + 2.6vw);display:block;width:min(29vw,440px)}
+.ya .txt p{font-size:clamp(16px,1.25vw,20px);line-height:1.45}
+.ya .txt dl{margin-top:22px;grid-template-columns:76px minmax(0,1fr);font-size:15px}
+.ya .txt+.txt{left:auto;right:var(--m);width:min(21vw,310px)}.ya .txt+.txt dl{margin:0}
+
+/* piezas */
+.pz{padding:clamp(48px,6vw,104px) var(--m)}
+.cab{margin-bottom:clamp(22px,2.6vw,40px)}
+.cel{position:relative;overflow:hidden;background:var(--ti);touch-action:pan-y;cursor:ew-resize;--p:clamp(20px,2.7vw,46px);--a:0}
+.cel img{width:100%;height:max(46vw,min(86svh,62vw));object-fit:cover;object-position:50% 0;user-select:none;-webkit-user-drag:none}
+.cel .so{position:absolute;inset:0;-webkit-mask-image:repeating-linear-gradient(90deg,#000 0 calc(var(--p)*var(--a)),#0000 calc(var(--p)*var(--a)) var(--p));mask-image:repeating-linear-gradient(90deg,#000 0 calc(var(--p)*var(--a)),#0000 calc(var(--p)*var(--a)) var(--p))}
+.ctl{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:18px;align-items:center;padding:18px var(--m) 0;font-weight:650}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;margin:0;background:none;color:#1d0a0b;cursor:ew-resize}
+input[type=range]::-webkit-slider-runnable-track{height:14px;background:repeating-linear-gradient(90deg,#1d0a0b 0 2px,#0000 2px 9px)}
+input[type=range]::-moz-range-track{height:14px;background:repeating-linear-gradient(90deg,#1d0a0b 0 2px,#0000 2px 9px)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:38px;margin-top:-12px;background:var(--ro);border:0;border-radius:0}
+input[type=range]::-moz-range-thumb{width:22px;height:38px;background:var(--ro);border:0;border-radius:0}
+.pista{display:flex;gap:max(14px,1.4vw);overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--m);padding-inline:var(--m);scrollbar-width:none}
+.pista::-webkit-scrollbar{display:none}
+.pista>*{flex:none;scroll-snap-align:start}
+.cro{gap:max(34px,4vw)}.cro img{height:clamp(190px,23vw,340px);width:auto;max-width:none}
+.mandos{display:flex;align-items:center;gap:10px;padding:20px var(--m) 0}
+.mandos button{width:54px;height:48px;border:0;background:var(--ro);color:var(--cr);cursor:pointer;display:grid;place-items:center;transition:transform .16s var(--s)}
+.mandos button:active{transform:scale(.96)}
+.mandos svg{width:24px;height:24px}
+.mandos output{font-weight:650;font-variant-numeric:tabular-nums;margin-left:8px}
+.dos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px}
+.dos figure{position:relative}.dos img{width:100%;height:auto}
+.dos figcaption{position:absolute;left:var(--m);top:var(--m);max-width:30ch;line-height:1.4}
+.dos figure+figure figcaption{left:calc(var(--m)*.8)}
+.dos b{display:block;font-size:clamp(21px,2vw,31px);line-height:1.15;margin-bottom:6px}
+.asc{display:grid;grid-template-columns:minmax(220px,300px) minmax(0,1fr);gap:20px 3vw;align-items:center}
+.asc .bot{display:flex;flex-direction:column}
+.asc button{display:flex;justify-content:space-between;align-items:center;min-height:46px;padding:6px 14px;border:0;border-top:1px solid #1d0a0b38;background:none;text-align:left;cursor:pointer;transition:background .16s,color .16s}
+.asc button:last-child{border-bottom:1px solid #1d0a0b38}
+.asc button span:last-child{font-variant-numeric:tabular-nums;opacity:.8;font-size:15px}
+.asc button[aria-pressed=true]{background:var(--ro);color:var(--cr);font-weight:700}
+.asc .vis{position:relative;aspect-ratio:1500/900}
+.asc .vis img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transform:translateY(14px);transition:opacity .22s,transform .3s var(--s)}
+.asc .vis img.on{opacity:1;transform:none}
+.asc .que{grid-column:2;font-size:clamp(18px,1.5vw,23px);line-height:1.4;min-height:2.8em;max-width:52ch}
+.pan{overflow-x:auto;scrollbar-width:thin;scrollbar-color:var(--du) var(--ox)}
+.pan img{width:100%;height:auto;max-width:none}
+.corte .cab{padding:clamp(40px,5vw,84px) var(--m) 0;margin:0}
+.par{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch}
+.par>div{padding:clamp(36px,4.4vw,76px) var(--m)}
+.par>div img{width:100%;height:auto;margin-top:26px}
+.giro{position:relative;touch-action:pan-y;cursor:grab;max-width:1500px;margin:auto}.giro:active{cursor:grabbing}
+.giro canvas{width:100%;height:auto;aspect-ratio:var(--ra,1200/680)}
+.tres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 2vw}
+.tres img{width:100%;height:auto;margin-bottom:8px}.tres b{font-size:19px}
+.d5{display:grid;grid-template-columns:1.86fr 1fr;grid-template-rows:repeat(2,minmax(0,1fr));overflow:hidden;gap:4px;height:min(92svh,54vw)}
+.d5 img{width:100%;height:100%;object-fit:cover}.d5 img:first-child{grid-row:1/3;object-position:60% 60%}.d5 img:nth-child(2){object-position:60% 80%}
+.des{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:24px 5vw;align-items:center}
+.des .to{position:relative;height:min(92svh,1000px);overflow:hidden}
+.des .to img{position:absolute;left:50%;bottom:calc((1 - var(--t,0))*25%);height:var(--h,44%);width:auto;max-width:none;transform:translate(-50%,calc(var(--t,0)*var(--z)*-1%));will-change:transform}
+.des ul{list-style:none;margin:26px 0 14px}.des li{padding:11px 0;border-top:1px solid #1d0a0b38;line-height:1.35}.des li b{display:block}
+.det{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 4vw;align-items:center}
+.det img{width:100%;height:auto}
+.fotos{display:grid;grid-template-columns:157fr 132fr 134fr;grid-template-rows:repeat(2,minmax(0,1fr));overflow:hidden;gap:4px;height:min(96svh,52vw)}
+.fotos img{width:100%;height:100%;object-fit:cover}.fotos img:nth-child(1),.fotos img:nth-child(2){grid-row:1/3}
+.lam button{all:unset;flex:none;scroll-snap-align:start;cursor:zoom-in;width:min(82vw,calc(72svh*2),1400px)}
+.lam.a2 button{width:min(82vw,calc(68svh*1.41),900px)}
+.lam.a1{display:flex;gap:max(14px,1.4vw);padding-inline:var(--m)}.lam.a1 button{width:min(44vw,460px)}
+.lam img{width:100%;height:auto;aspect-ratio:var(--r);background:#0001}
+.lam button:focus-visible{outline:3px solid var(--ro);outline-offset:-3px}
+#contacto{position:relative;min-height:100svh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr)}
+#contacto .txt{padding:var(--m) var(--m) 120px;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;font-size:18px}
+#contacto .txt p:first-child{font-size:clamp(25px,2.5vw,40px);font-weight:700;line-height:1.12;margin-bottom:22px}
+#contacto a:not(.bt){font-weight:650;padding:7px 0;display:inline-block}
+#contacto img{width:100%;height:100%;object-fit:cover}
+
+/* guia: cada grupo de lineas es un proyecto y cada linea una parte */
+.guia{position:fixed;z-index:9;right:var(--m);bottom:max(18px,env(safe-area-inset-bottom));display:flex;background:var(--cr);color:var(--ti);box-shadow:0 6px 28px #1d0a0b40;transform:translateY(140%);transition:transform .32s var(--s)}
+.guia.ver{transform:none}
+.guia a{display:block;padding:9px 15px 8px;text-decoration:none;font-size:14.5px;font-weight:600;line-height:1.2}
+.guia i{display:flex;gap:4px;height:13px;margin-bottom:5px}
+.guia i s{width:2px;background:currentColor;opacity:.4;transition:width .25s var(--s),opacity .2s,background .2s}
+.guia i s.on{width:9px;opacity:1;background:var(--ro)}
+dialog{border:0;padding:0;background:var(--ti);color:var(--cr);width:100vw;height:100dvh;max-width:none;max-height:none;overflow:hidden}
+dialog::backdrop{background:var(--ti)}
+dialog .caja{width:100%;height:100%;overflow:auto;display:grid;place-items:center}
+dialog img{max-width:100vw;max-height:calc(100dvh - 76px);width:auto;height:auto;margin-bottom:76px}
+dialog.zoom .caja{place-items:start}dialog.zoom img{max-width:none;max-height:none;width:max(200vw,1700px)}
+dialog nav{position:absolute;left:0;right:0;bottom:0;height:76px;display:flex;align-items:center;justify-content:center;gap:10px;background:var(--ti)}
+dialog nav button{min-width:54px;height:48px;padding:0 16px;border:0;background:var(--cr);color:var(--ti);font-weight:650;cursor:pointer}
+dialog output{min-width:74px;text-align:center;font-variant-numeric:tabular-nums}
+
+@media(max-width:860px){
+.acc{margin-top:20px}.maq{grid-template-columns:minmax(0,1fr);grid-template-rows:none;background:var(--du);padding-top:10px;gap:34px}.maq a{display:block}.maq a:last-child img{width:62%}.maq a:nth-child(2) img{width:88%}.maq .ti{height:22px;margin-top:14px}
+.antes{height:300svh}.rot{bottom:calc(54px + env(safe-area-inset-bottom));padding:18px var(--m) 20px}.rot h2{font-size:38px}.pro{margin:12px 0 10px}.baja{top:14px;font-size:15px}
+.docu{grid-template-columns:minmax(0,1fr)}.docu .lam.a1{justify-content:flex-start}
+#portada{height:auto;min-height:0}#portada .ti,#portada .cap{display:none}#portada .mov{display:block;width:100%;height:auto}
+#portada p,#portada p+p{position:static;text-align:left;padding:16px var(--m) 0}#portada p+p{padding:2px var(--m) 24px;opacity:.9}
+.perfil,.pies{grid-template-columns:minmax(0,1fr)}
+.fila{--k:calc((100vw - 2*var(--m))/122);display:block;border:0}.fila a{margin:0 0 26px;width:100%;text-decoration:none}.fila .nom{display:block;border-top:2px solid var(--ti);padding-top:7px;font-size:15.5px;line-height:1.4}.fila .nom b{display:block;font-size:19px}.pies{display:none}.fila a img{width:calc(var(--w)*var(--k));margin-bottom:calc(var(--k)*-1)}
+.wi{grid-template-columns:minmax(0,1fr);min-height:0}.wi .txt{padding:34px var(--m) 30px}.wi dl{margin-top:4px}.tiras{height:104vw;gap:5px}
+.vo{height:auto;max-height:none;min-height:0;display:flex;flex-direction:column}.vo .ti,.vo .txt,.vo .fig,.ya .txt+.txt{position:relative;left:auto;top:auto;right:auto}.vo .ti{margin:22px var(--m) 0;order:0}
+.vo .fig{order:1;width:196vw;margin:-5vw 0 0 -92vw}.premio{position:static;order:1;margin:0 var(--m);position:relative;right:auto;bottom:auto;z-index:1;margin-top:-22px;align-self:flex-start;font-size:16px}.vo .txt{order:2;display:grid;grid-template-columns:minmax(0,1fr);gap:20px;padding:24px var(--m) 34px;font-size:17px;width:auto}
+.ya .fig{width:215vw;margin:-3vw 0 0 -72vw}.ya .txt{padding-bottom:0}.ya .txt+.txt{width:auto;order:3;padding:6px var(--m) 34px}.vo dl,.ya .txt dl{font-size:15.5px;grid-template-columns:76px minmax(0,1fr)}
+.cel img{height:118vw;object-position:44% 0}
+.dos{grid-template-columns:minmax(0,1fr)}.dos figure+figure figcaption{left:var(--m)}.dos figcaption{font-size:15.5px;max-width:34ch}
+.asc{grid-template-columns:minmax(0,1fr)}.asc .vis{order:-2;margin-inline:calc(var(--m)*-.6)}.asc .que{grid-column:1;order:-1;min-height:4.2em}.asc .bot{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}.asc button,.asc button:last-child{border:1px solid #1d0a0b38;justify-content:center;padding:4px;min-height:50px;font-size:15px}.asc button span:last-child{display:none}
+.pan img{width:auto;height:min(82svh,150vw)}
+.par,.tres,.des,.det{grid-template-columns:minmax(0,1fr)}
+.giro{margin-inline:calc(var(--m)*-1)}.giro canvas{aspect-ratio:1/1}
+.d5{height:auto;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:88vw 44vw}.d5 img:first-child{grid-row:1;grid-column:1/3}
+.des .to{height:min(78svh,150vw);order:-1}
+.fotos{height:auto;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:72vw 50vw}.fotos img:nth-child(1),.fotos img:nth-child(2){grid-row:1}
+#contacto{grid-template-columns:minmax(0,1fr)}#contacto img{height:96vw;order:-1}#contacto .txt{padding-top:34px}
+.guia{left:0;right:0;bottom:0;justify-content:space-between;padding-bottom:env(safe-area-inset-bottom)}.guia a{padding:8px 0 9px;flex:1;text-align:center;font-size:13.5px}.guia i{justify-content:center;gap:3px}
+}
+@media(prefers-reduced-motion:reduce){.antes{height:100svh}.baja{display:none}html.sua{scroll-behavior:auto}*,*::before{transition:none!important}}
+</style></head><body>
+<header id="portada" data-g="inicio">
+<h1 class="vh">Portafolio de Fabrizio Matias Alejandro Diaz Espinoza</h1>
+<svg class="ti" viewBox="162 -1518 17518 1557" aria-hidden="true"><path d="M1049 -1161H735V-842H1049Q1189 -842 1242 -878Q1296 -913 1296 -1001Q1296 -1090 1242 -1126Q1189 -1161 1049 -1161ZM162 0V-1479H1268Q1582 -1479 1752 -1354Q1923 -1228 1923 -999Q1923 -771 1752 -646Q1582 -520 1268 -520H735V0Z M2607 -739Q2607 -546 2705 -444Q2802 -342 2986 -342Q3170 -342 3268 -444Q3365 -546 3365 -739Q3365 -933 3268 -1036Q3170 -1139 2986 -1139Q2802 -1139 2705 -1036Q2607 -933 2607 -739ZM1991 -739Q1991 -1125 2242 -1322Q2493 -1518 2986 -1518Q3479 -1518 3730 -1322Q3981 -1125 3981 -739Q3981 -354 3730 -158Q3479 39 2986 39Q2493 39 2242 -158Q1991 -354 1991 -739Z M5304 -1479Q5497 -1479 5613 -1460Q5729 -1442 5794 -1403Q5877 -1354 5921 -1272Q5964 -1189 5964 -1081Q5964 -950 5899 -850Q5834 -751 5720 -707Q5818 -666 5858 -606Q5897 -545 5904 -392Q5905 -375 5906 -345Q5920 -55 5984 -23V0H5347Q5318 -47 5315 -182Q5313 -261 5308 -304Q5299 -385 5254 -418Q5208 -451 5101 -451H4759V0H4178V-1479ZM4759 -840H5093Q5224 -840 5278 -871Q5331 -902 5331 -975Q5331 -1047 5281 -1076Q5230 -1104 5079 -1104H4759Z M6544 0V-1104H6009V-1479H7654V-1104H7117V0Z M8360 -510H8727L8549 -1030ZM7558 0 8199 -1479H8926L9524 0H8903L8854 -145H8225L8172 0Z M9587 0V-1479H11063V-1116H10160V-915H10898V-551H10160V0Z M11735 -739Q11735 -546 11833 -444Q11930 -342 12114 -342Q12298 -342 12396 -444Q12493 -546 12493 -739Q12493 -933 12396 -1036Q12298 -1139 12114 -1139Q11930 -1139 11833 -1036Q11735 -933 11735 -739ZM11119 -739Q11119 -1125 11370 -1322Q11621 -1518 12114 -1518Q12607 -1518 12858 -1322Q13109 -1125 13109 -739Q13109 -354 12858 -158Q12607 39 12114 39Q11621 39 11370 -158Q11119 -354 11119 -739Z M13306 0V-1479H13879V-406H14782V0Z M14922 0V-1479H15495V0Z M16306 -739Q16306 -546 16404 -444Q16501 -342 16685 -342Q16869 -342 16967 -444Q17064 -546 17064 -739Q17064 -933 16967 -1036Q16869 -1139 16685 -1139Q16501 -1139 16404 -1036Q16306 -933 16306 -739ZM15690 -739Q15690 -1125 15941 -1322Q16192 -1518 16685 -1518Q17178 -1518 17429 -1322Q17680 -1125 17680 -739Q17680 -354 17429 -158Q17178 39 16685 39Q16192 39 15941 -158Q15690 -354 15690 -739Z"/></svg><img src="i/portada.webp" alt="El ex Banco Wiese en una foto impresa como celosía, con los pisos nuevos encima" width="2600" height="1318" class="cap" fetchpriority="high"><img src="i/portada_m.webp" alt="Portafolio: el ex Banco Wiese en una foto impresa como celosía, con los pisos nuevos encima" width="1000" height="1882" class="mov">
+<p>Fabrizio Matias Alejandro<br>Diaz Espinoza</p><p>Arquitectura, UPN Lima<br>2026</p></header>
+<main>
+<section id="proyectos">
+<div class="perfil"><p>Soy estudiante de Arquitectura en la UPN, 6.º ciclo. Dibujo y modelo en AutoCAD, Revit y SketchUp, y preparo láminas, paneles y dossiers listos para imprimir. Busco mi primera experiencia en un estudio, una constructora o una inmobiliaria.</p>
+<div><dl><dt>Correo</dt><dd><a href="mailto:Mtiasqq77@gmail.com">Mtiasqq77@gmail.com</a></dd><dt>WhatsApp</dt><dd><a href="https://wa.me/51947387980">+51 947 387 980</a></dd><dt>Programas</dt><dd>AutoCAD, SketchUp y diagramación, avanzado. Revit, intermedio. También ArchiCAD, D5 Render y Affinity.</dd></dl>
+<p class="acc"><a class="bt" href="pdf/CV_Fabrizio_Diaz_Espinoza.pdf" target="_blank" rel="noopener">Abrir CV en PDF, 2,8 MB</a><a class="bt cl" href="pdf/Portafolio_Fabrizio_Diaz.pdf" target="_blank" rel="noopener">Portafolio en PDF, 9,2 MB</a></p></div></div>
+<div class="maq">
+<a href="#wiese"><img src="i/m_wiese.webp" alt="Maqueta digital de Re-Activa Wiese" width="1601" height="917" loading=lazy decoding=async><div><span class="vh">Re-Activa Wiese</span><svg class="ti" viewBox="162 -1518 24160 1563" aria-hidden="true"><path d="M1288 -1479Q1481 -1479 1597 -1460Q1713 -1442 1778 -1403Q1861 -1354 1904 -1272Q1948 -1189 1948 -1081Q1948 -950 1883 -850Q1818 -751 1704 -707Q1802 -666 1842 -606Q1881 -545 1888 -392Q1889 -375 1890 -345Q1904 -55 1968 -23V0H1331Q1302 -47 1299 -182Q1297 -261 1292 -304Q1283 -385 1238 -418Q1192 -451 1085 -451H743V0H162V-1479ZM743 -840H1077Q1208 -840 1262 -871Q1315 -902 1315 -975Q1315 -1047 1264 -1076Q1214 -1104 1063 -1104H743Z M2151 0V-1479H3718V-1116H2724V-940H3529V-575H2724V-381H3767V0Z M3875 -373V-774H4618V-373Z M5445 -510H5812L5634 -1030ZM4643 0 5284 -1479H6011L6609 0H5988L5939 -145H5310L5257 0Z M7905 -858Q7891 -995 7808 -1067Q7725 -1139 7581 -1139Q7397 -1139 7300 -1036Q7202 -933 7202 -739Q7202 -546 7300 -444Q7397 -342 7581 -342Q7714 -342 7796 -402Q7877 -463 7903 -582H8564Q8519 -275 8270 -118Q8020 39 7581 39Q7088 39 6837 -158Q6586 -354 6586 -739Q6586 -1125 6837 -1322Q7088 -1518 7581 -1518Q8041 -1518 8293 -1348Q8545 -1177 8560 -858Z M9113 0V-1104H8578V-1479H10223V-1104H9686V0Z M10348 0V-1479H10921V0Z M11603 0 10950 -1479H11597L11910 -489L12240 -1479H12881L12201 0Z M13493 -510H13860L13682 -1030ZM12691 0 13332 -1479H14059L14657 0H14036L13987 -145H13358L13305 0Z  M15879 0 15373 -1479H15990L16246 -446L16520 -1479H16993L17270 -446L17511 -1479H18130L17622 0H16999L16749 -956L16495 0Z M18128 0V-1479H18701V0Z M18982 0V-1479H20549V-1116H19555V-940H20360V-575H19555V-381H20598V0Z M20650 -450 21344 -451Q21352 -391 21419 -358Q21486 -326 21602 -326Q21718 -326 21775 -352Q21833 -379 21833 -432Q21833 -479 21783 -508Q21733 -536 21629 -549L21201 -602Q20935 -634 20800 -745Q20666 -856 20666 -1042Q20666 -1290 20869 -1404Q21073 -1518 21518 -1518Q21980 -1518 22205 -1404Q22430 -1290 22448 -1049H21782Q21771 -1119 21698 -1154Q21625 -1190 21493 -1190Q21397 -1190 21342 -1164Q21287 -1137 21287 -1092Q21287 -1050 21329 -1028Q21372 -1006 21506 -987L22028 -913Q22273 -878 22394 -770Q22515 -663 22515 -481Q22515 -209 22273 -82Q22031 45 21510 45Q21096 45 20874 -83Q20653 -211 20650 -450Z M22706 0V-1479H24273V-1116H23279V-940H24084V-575H23279V-381H24322V0Z"/></svg><p>Reciclaje de un banco de 1957 en el Centro de Lima. Taller de Arquitectura 6.</p></div></a>
+<a href="#vortice"><img src="i/m_vortice.webp" alt="Maqueta digital de VÓRTICE" width="1400" height="746" loading=lazy decoding=async><div><span class="vh">VÓRTICE</span><svg class="ti" viewBox="-90 -1944 12198 1983" aria-hidden="true"><path d="M563 0 -90 -1479H557L870 -489L1200 -1479H1841L1161 0Z M2402 -739Q2402 -546 2500 -444Q2597 -342 2781 -342Q2965 -342 3063 -444Q3160 -546 3160 -739Q3160 -933 3063 -1036Q2965 -1139 2781 -1139Q2597 -1139 2500 -1036Q2402 -933 2402 -739ZM1786 -739Q1786 -1125 2037 -1322Q2288 -1518 2781 -1518Q3274 -1518 3525 -1322Q3776 -1125 3776 -739Q3776 -354 3525 -158Q3274 39 2781 39Q2288 39 2037 -158Q1786 -354 1786 -739ZM2521 -1630 2709 -1944H3311L3008 -1630Z M5099 -1479Q5292 -1479 5408 -1460Q5524 -1442 5589 -1403Q5672 -1354 5716 -1272Q5759 -1189 5759 -1081Q5759 -950 5694 -850Q5629 -751 5515 -707Q5613 -666 5653 -606Q5692 -545 5699 -392Q5700 -375 5701 -345Q5715 -55 5779 -23V0H5142Q5113 -47 5110 -182Q5108 -261 5103 -304Q5094 -385 5049 -418Q5003 -451 4896 -451H4554V0H3973V-1479ZM4554 -840H4888Q5019 -840 5073 -871Q5126 -902 5126 -975Q5126 -1047 5076 -1076Q5025 -1104 4874 -1104H4554Z M6339 0V-1104H5804V-1479H7449V-1104H6912V0Z M7574 0V-1479H8147V0Z M9661 -858Q9647 -995 9564 -1067Q9481 -1139 9337 -1139Q9153 -1139 9056 -1036Q8958 -933 8958 -739Q8958 -546 9056 -444Q9153 -342 9337 -342Q9470 -342 9552 -402Q9633 -463 9659 -582H10320Q10275 -275 10026 -118Q9776 39 9337 39Q8844 39 8593 -158Q8342 -354 8342 -739Q8342 -1125 8593 -1322Q8844 -1518 9337 -1518Q9797 -1518 10049 -1348Q10301 -1177 10316 -858Z M10492 0V-1479H12059V-1116H11065V-940H11870V-575H11065V-381H12108V0Z"/></svg><p>Centro cultural y comercial en Asia, Cañete. Taller de Arquitectura 5.<br><em>2.º lugar, Expoproyectos UPN 2026-I</em></p></div></a>
+<a href="#wayra"><img src="i/m_wayra.webp" alt="Maqueta digital de Casa Wayra" width="840" height="908" loading=lazy decoding=async><div><span class="vh">Casa Wayra</span><svg class="ti" viewBox="76 -1518 18345 1563" aria-hidden="true"><path d="M1395 -858Q1381 -995 1298 -1067Q1215 -1139 1071 -1139Q887 -1139 790 -1036Q692 -933 692 -739Q692 -546 790 -444Q887 -342 1071 -342Q1204 -342 1286 -402Q1367 -463 1393 -582H2054Q2009 -275 1760 -118Q1510 39 1071 39Q578 39 327 -158Q76 -354 76 -739Q76 -1125 327 -1322Q578 -1518 1071 -1518Q1531 -1518 1783 -1348Q2035 -1177 2050 -858Z M2807 -510H3174L2996 -1030ZM2005 0 2646 -1479H3373L3971 0H3350L3301 -145H2672L2619 0Z M3942 -450 4636 -451Q4644 -391 4711 -358Q4778 -326 4894 -326Q5010 -326 5068 -352Q5125 -379 5125 -432Q5125 -479 5075 -508Q5025 -536 4921 -549L4493 -602Q4227 -634 4093 -745Q3958 -856 3958 -1042Q3958 -1290 4162 -1404Q4365 -1518 4810 -1518Q5272 -1518 5497 -1404Q5722 -1290 5740 -1049H5074Q5063 -1119 4990 -1154Q4917 -1190 4785 -1190Q4689 -1190 4634 -1164Q4579 -1137 4579 -1092Q4579 -1050 4622 -1028Q4664 -1006 4798 -987L5320 -913Q5565 -878 5686 -770Q5807 -663 5807 -481Q5807 -209 5565 -82Q5323 45 4802 45Q4388 45 4167 -83Q3945 -211 3942 -450Z M6579 -510H6946L6768 -1030ZM5777 0 6418 -1479H7145L7743 0H7122L7073 -145H6444L6391 0Z  M8965 0 8459 -1479H9076L9332 -446L9606 -1479H10079L10356 -446L10597 -1479H11216L10708 0H10085L9835 -956L9581 0Z M11795 -510H12162L11984 -1030ZM10993 0 11634 -1479H12361L12959 0H12338L12289 -145H11660L11607 0Z M13421 0V-418L12772 -1479H13446L13712 -870L13995 -1479H14654L13995 -418V0Z M15813 -1479Q16006 -1479 16122 -1460Q16238 -1442 16303 -1403Q16386 -1354 16430 -1272Q16473 -1189 16473 -1081Q16473 -950 16408 -850Q16343 -751 16229 -707Q16327 -666 16367 -606Q16406 -545 16413 -392Q16414 -375 16415 -345Q16429 -55 16493 -23V0H15856Q15827 -47 15824 -182Q15822 -261 15817 -304Q15808 -385 15763 -418Q15717 -451 15610 -451H15268V0H14687V-1479ZM15268 -840H15602Q15733 -840 15787 -871Q15840 -902 15840 -975Q15840 -1047 15790 -1076Q15739 -1104 15588 -1104H15268Z M17257 -510H17624L17446 -1030ZM16455 0 17096 -1479H17823L18421 0H17800L17751 -145H17122L17069 0Z"/></svg><p>Vivienda de quincha en La Merced. Taller de Construcción 2.</p></div></a></div>
+</section>
+
+<section id="wiese" class="wi rojo" data-g="wiese">
+<div class="txt"><h2 class="vh">Re-Activa Wiese</h2><div><svg class="ti" viewBox="162 -1518 14495 1557" aria-hidden="true"><path d="M1288 -1479Q1481 -1479 1597 -1460Q1713 -1442 1778 -1403Q1861 -1354 1904 -1272Q1948 -1189 1948 -1081Q1948 -950 1883 -850Q1818 -751 1704 -707Q1802 -666 1842 -606Q1881 -545 1888 -392Q1889 -375 1890 -345Q1904 -55 1968 -23V0H1331Q1302 -47 1299 -182Q1297 -261 1292 -304Q1283 -385 1238 -418Q1192 -451 1085 -451H743V0H162V-1479ZM743 -840H1077Q1208 -840 1262 -871Q1315 -902 1315 -975Q1315 -1047 1264 -1076Q1214 -1104 1063 -1104H743Z M2151 0V-1479H3718V-1116H2724V-940H3529V-575H2724V-381H3767V0Z M3875 -373V-774H4618V-373Z M5445 -510H5812L5634 -1030ZM4643 0 5284 -1479H6011L6609 0H5988L5939 -145H5310L5257 0Z M7905 -858Q7891 -995 7808 -1067Q7725 -1139 7581 -1139Q7397 -1139 7300 -1036Q7202 -933 7202 -739Q7202 -546 7300 -444Q7397 -342 7581 -342Q7714 -342 7796 -402Q7877 -463 7903 -582H8564Q8519 -275 8270 -118Q8020 39 7581 39Q7088 39 6837 -158Q6586 -354 6586 -739Q6586 -1125 6837 -1322Q7088 -1518 7581 -1518Q8041 -1518 8293 -1348Q8545 -1177 8560 -858Z M9113 0V-1104H8578V-1479H10223V-1104H9686V0Z M10348 0V-1479H10921V0Z M11603 0 10950 -1479H11597L11910 -489L12240 -1479H12881L12201 0Z M13493 -510H13860L13682 -1030ZM12691 0 13332 -1479H14059L14657 0H14036L13987 -145H13358L13305 0Z"/></svg><svg class="ti" viewBox="-123 -1518 8948 1563" aria-hidden="true"><path d="M383 0 -123 -1479H494L750 -446L1024 -1479H1497L1774 -446L2015 -1479H2634L2126 0H1503L1253 -956L999 0Z M2632 0V-1479H3205V0Z M3486 0V-1479H5053V-1116H4059V-940H4864V-575H4059V-381H5102V0Z M5153 -450 5847 -451Q5855 -391 5922 -358Q5989 -326 6105 -326Q6221 -326 6279 -352Q6336 -379 6336 -432Q6336 -479 6286 -508Q6236 -536 6132 -549L5704 -602Q5438 -634 5304 -745Q5169 -856 5169 -1042Q5169 -1290 5373 -1404Q5576 -1518 6021 -1518Q6483 -1518 6708 -1404Q6933 -1290 6951 -1049H6285Q6274 -1119 6201 -1154Q6128 -1190 5996 -1190Q5900 -1190 5845 -1164Q5790 -1137 5790 -1092Q5790 -1050 5833 -1028Q5875 -1006 6009 -987L6531 -913Q6776 -878 6897 -770Q7018 -663 7018 -481Q7018 -209 6776 -82Q6534 45 6013 45Q5599 45 5378 -83Q5156 -211 5153 -450Z M7209 0V-1479H8776V-1116H7782V-940H8587V-575H7782V-381H8825V0Z"/></svg></div>
+<p>El ex Banco Wiese, de Enrique Seoane Ros (1957), es hoy un supermercado. La mitad del segundo nivel está vacía, la azotea se usa como estacionamiento y los 111 metros de frente a Jr. Cusco quedan sin actividad cuando cierra.</p>
+<p>El proyecto conserva los 11 010 m² de concreto y agrega 9 945 m² en cuatro niveles de acero, con auditorio, biblioteca, talleres de arte y música, y una azotea pública.</p>
+<dl><dt>Lugar</dt><dd>Jr. Cusco 245, Centro Histórico de Lima</dd><dt>Curso</dt><dd>Taller de Arquitectura 6, 2026-II</dd><dt>Cátedra</dt><dd>Juan Carlos Julcahuanca Vera, José Carlos Torres Purizaga</dd><dt>Equipo</dt><dd>Rebeka Escurra, Luis Fernando Torres, Lucero Fernandez, Fabrizio Diaz</dd><dt>Mi parte</dt><dd>Planos en AutoCAD, modelo en Revit, panel y dossier</dd></dl></div>
+<div class="tiras"><img src="i/an_hall.webp" alt="Primer nivel, supermercado" width="560" height="1440" loading=lazy decoding=async><img src="i/an_esc.webp" alt="Escalera mecánica" width="420" height="1464" loading=lazy decoding=async><img src="i/an_techo.webp" alt="Azotea usada como estacionamiento" width="800" height="1440" loading=lazy decoding=async></div>
+</section>
+
+<section class="antes" id="cambio" data-g="wiese"><div class="pin"><img src="i/hoy.webp" alt="" width="1600" height="1200" class="ia"><img src="i/propuesta.webp" alt="La esquina con el proyecto: cuatro niveles nuevos con celosías rojas" width="2000" height="1500" class="ib"><canvas role="img"></canvas>
+<div class="rot" data-e="0"><div class="cam"><div><h2>Así está hoy</h2><p>Un supermercado con medio segundo nivel vacío y una azotea para autos.</p></div><div><h2>Así quedaría</h2><p>Cuatro niveles de acero y una azotea pública sobre el banco de 1957.</p></div></div>
+<div class="pro" aria-hidden="true"><s></s><s></s><s></s><s></s><s></s><s></s><s></s><s></s><s></s><s></s><s></s><s></s><s></s><s></s><s></s><s></s></div><div class="tog" role="group" aria-label="Comparar la esquina"><button type="button" aria-pressed="true">Hoy</button><button type="button" aria-pressed="false">Propuesta</button></div></div><p class="baja" aria-hidden="true">Sigue bajando y mira el cambio</p></div></section>
+
+<section class="arena" data-g="wiese" style="padding-block:clamp(48px,5.6vw,92px)">
+<div class="cab" style="padding-inline:var(--m)"><h2>Croquis del equipo</h2></div>
+<div class="pista cro" tabindex="0" aria-label="Croquis a mano"><img src="i/cro/1Ba.webp" alt="Tres opciones de volumen" width="1000" height="737" loading=lazy decoding=async><img src="i/cro/2Ab.webp" alt="Forma y parte de atrás" width="1000" height="685" loading=lazy decoding=async><img src="i/cro/2Aa.webp" alt="El volumen nuevo se levanta sobre el banco" width="1000" height="653" loading=lazy decoding=async><img src="i/cro/2Bb.webp" alt="Seis niveles sobre la base existente" width="1000" height="690" loading=lazy decoding=async><img src="i/cro/3Aa.webp" alt="Plantas con las calles" width="1000" height="870" loading=lazy decoding=async><img src="i/cro/3Ab.webp" alt="Programa en corte y recorrido" width="1000" height="697" loading=lazy decoding=async><img src="i/cro/5Aa.webp" alt="Tercer piso y columnas en V" width="1000" height="723" loading=lazy decoding=async><img src="i/cro/3Ba.webp" alt="Pasadizos y vacíos" width="1000" height="706" loading=lazy decoding=async><img src="i/cro/1Bb.webp" alt="Fachada por niveles" width="1000" height="768" loading=lazy decoding=async><img src="i/cro/2Ba.webp" alt="Fachada entre los vecinos" width="1000" height="679" loading=lazy decoding=async><img src="i/cro/5Bb.webp" alt="Cerramientos y celosía de techo" width="1000" height="746" loading=lazy decoding=async><img src="i/cro/6Aa.webp" alt="Opciones de celosía" width="1000" height="710" loading=lazy decoding=async></div>
+</section>
+
+<section class="dos" data-g="wiese"><figure><img src="i/axo_hoy.webp" alt="Axonometría del edificio actual, con autos en la azotea" width="1600" height="1622" loading=lazy decoding=async><figcaption><b>Hoy</b>Supermercado, medio segundo nivel vacío y una azotea para autos.</figcaption></figure><figure><img src="i/axo_prop.webp" alt="Axonometría de la propuesta con pérgola, atrio y celosías" width="1600" height="1622" loading=lazy decoding=async><figcaption><b>Propuesta</b>Cuatro niveles de acero y una azotea pública sobre la misma base.</figcaption></figure></section>
+
+<section class="pz arena" data-g="wiese"><div class="cab"><h2>Gira el edificio</h2><p>De la esquina con Jr. Carabaya a la de Jr. Lampa.</p></div>
+<div class="giro" data-f="g_wiese" data-n="23" data-i="3" data-arco style="--ra:1200/620"><canvas role="img" aria-label="Maqueta digital de Re-Activa Wiese"></canvas></div><input type="range" min="0" max="22" step="any" value="3" aria-label="Girar el modelo de Re-Activa Wiese" style="display:block;max-width:760px;margin:6px auto 0"></section>
+
+<section class="pz" data-g="wiese"><div class="cab"><h2>Ocho niveles</h2><p>Los muros de 1957 van en oscuro y la obra nueva en rojo.</p></div>
+<div class="asc"><div class="bot" role="group" aria-label="Elegir nivel"></div><div class="vis"></div><p class="que" aria-live="polite"></p></div></section>
+
+<section class="noche corte" data-g="wiese"><div class="cab"><h2>Corte longitudinal por el auditorio</h2><p>Abajo, el banco de 1957 con el stage bar, el restaurante y las tiendas. Arriba, la obra nueva.</p></div>
+<div class="pan" tabindex="0" aria-label="Corte longitudinal, se puede desplazar hacia los lados"><img src="i/corte.webp" alt="Corte en perspectiva con auditorio, biblioteca, coworking, talleres, restaurante y stage bar" width="3200" height="1622" loading=lazy decoding=async></div></section>
+
+<section class="par" data-g="wiese"><div class="noche"><h2>El atrio lleva luz hasta el hall de 1957</h2><img src="i/corte_t.webp" alt="Corte transversal por el atrio y el auditorio" width="1700" height="1545" loading=lazy decoding=async></div><div><h2>Celosía de acero corten y columnas en V sobre la base de 1957</h2><img src="i/det_fach.webp" alt="Tajada de la fachada, del zócalo de piedra a la pérgola" width="1040" height="1880" loading=lazy decoding=async></div></section>
+
+<section class="pz arena docu" data-g="wiese"><div><h2>Los dos paneles de Taller 6</h2><p>El diagnóstico del ex Banco Wiese y la propuesta, en formato A1.</p><p class="acc"><button type="button" class="bt" data-abre="pw">Ver en grande</button><a class="bt cl" href="pdf/Paneles_Re-Activa_Wiese.pdf" target="_blank" rel="noopener">Abrir PDF, 7,2 MB</a></p></div><div class="lam a1" id="pw"><button type="button" data-g="w/01.webp"><img style="--r:.706" src="w/01m.webp" alt="Panel A1: ex Banco Wiese, diagnóstico urbano y del edificio" width="900" height="1274" loading="lazy" decoding="async"></button><button type="button" data-g="w/02.webp"><img style="--r:.706" src="w/02m.webp" alt="Panel A1: Re-Activa Wiese, proceso, programa, estructura y corte" width="900" height="1274" loading="lazy" decoding="async"></button></div></section>
+
+<section id="vortice" class="abre vo" data-g="vortice"><h2 class="vh">VÓRTICE</h2><svg class="ti" viewBox="-90 -1944 12198 1983" aria-hidden="true"><path d="M563 0 -90 -1479H557L870 -489L1200 -1479H1841L1161 0Z M2402 -739Q2402 -546 2500 -444Q2597 -342 2781 -342Q2965 -342 3063 -444Q3160 -546 3160 -739Q3160 -933 3063 -1036Q2965 -1139 2781 -1139Q2597 -1139 2500 -1036Q2402 -933 2402 -739ZM1786 -739Q1786 -1125 2037 -1322Q2288 -1518 2781 -1518Q3274 -1518 3525 -1322Q3776 -1125 3776 -739Q3776 -354 3525 -158Q3274 39 2781 39Q2288 39 2037 -158Q1786 -354 1786 -739ZM2521 -1630 2709 -1944H3311L3008 -1630Z M5099 -1479Q5292 -1479 5408 -1460Q5524 -1442 5589 -1403Q5672 -1354 5716 -1272Q5759 -1189 5759 -1081Q5759 -950 5694 -850Q5629 -751 5515 -707Q5613 -666 5653 -606Q5692 -545 5699 -392Q5700 -375 5701 -345Q5715 -55 5779 -23V0H5142Q5113 -47 5110 -182Q5108 -261 5103 -304Q5094 -385 5049 -418Q5003 -451 4896 -451H4554V0H3973V-1479ZM4554 -840H4888Q5019 -840 5073 -871Q5126 -902 5126 -975Q5126 -1047 5076 -1076Q5025 -1104 4874 -1104H4554Z M6339 0V-1104H5804V-1479H7449V-1104H6912V0Z M7574 0V-1479H8147V0Z M9661 -858Q9647 -995 9564 -1067Q9481 -1139 9337 -1139Q9153 -1139 9056 -1036Q8958 -933 8958 -739Q8958 -546 9056 -444Q9153 -342 9337 -342Q9470 -342 9552 -402Q9633 -463 9659 -582H10320Q10275 -275 10026 -118Q9776 39 9337 39Q8844 39 8593 -158Q8342 -354 8342 -739Q8342 -1125 8593 -1322Q8844 -1518 9337 -1518Q9797 -1518 10049 -1348Q10301 -1177 10316 -858Z M10492 0V-1479H12059V-1116H11065V-940H11870V-575H11065V-381H12108V0Z"/></svg><img src="i/vo.webp" alt="VÓRTICE desde la avenida: la biblioteca con parasoles rojos sobre columnas en V y la plaza" width="2600" height="1318" class="fig" loading=lazy decoding=async>
+<p class="premio"><b>2.º lugar</b>Expoproyectos UPN 2026-I</p><div class="txt"><p>Tres bloques se apoyan en los bordes del lote y dejan una plaza en el centro. La biblioteca se levanta sobre columnas en V para que la plaza pase por debajo.</p><dl><dt>Lugar</dt><dd>Santa Cruz de Asia, Cañete</dd><dt>Curso</dt><dd>Taller de Arquitectura 5, 2026-I</dd><dt>Cátedra</dt><dd>Kevin Muñoz Quispe, Alejandro Pisconte Vargas</dd><dt>Equipo</dt><dd>Fabrizio Diaz, Luis Fernando Torres, Johan Vicente</dd></dl></div></section>
+
+<section class="pz arena" data-g="vortice"><div class="cab"><h2>Gira la maqueta</h2><p>Biblioteca, talleres y restaurante rodean la plaza y siguen la pendiente.</p></div>
+<div class="giro" data-f="g_vortice" data-n="36" data-i="0"><canvas role="img" aria-label="Maqueta digital de VÓRTICE"></canvas></div><input type="range" min="0" max="35" step="any" value="0" aria-label="Girar la maqueta de VÓRTICE" style="display:block;max-width:760px;margin:6px auto 0"></section>
+
+<section class="pz" data-g="vortice"><div class="cab"><h2>Tres niveles que siguen la ladera</h2></div><div class="tres"><div><img src="i/vo_n0.webp" alt="Primer nivel" width="1300" height="962" loading=lazy decoding=async><b>Primer nivel, ±0,00</b><p>Museo, auditorio para 264 personas, librería, danza y restaurante.</p></div><div><img src="i/vo_n4.webp" alt="Segundo nivel" width="1300" height="962" loading=lazy decoding=async><b>Segundo nivel, +4,00</b><p>Plaza, galería, taller de escultura, S.U.M. y cafetería.</p></div><div><img src="i/vo_n9.webp" alt="Tercer nivel" width="1300" height="962" loading=lazy decoding=async><b>Tercer nivel, +9,00</b><p>Biblioteca, cubículos y dos terrazas techadas.</p></div></div></section>
+
+<section class="d5" data-g="vortice" aria-label="Renders del equipo en D5"><img src="i/d5_plaza.webp" alt="La plaza vista desde la terraza" width="2000" height="1543" loading=lazy decoding=async><img src="i/d5_frente.webp" alt="Frente de VÓRTICE" width="1300" height="731" loading=lazy decoding=async><img src="i/d5_calle.webp" alt="VÓRTICE desde la avenida" width="1300" height="874" loading=lazy decoding=async></section>
+
+<section class="pz docu" data-g="vortice"><div><h2>Los dos paneles de VÓRTICE</h2><p>Plan maestro, estrategias, estructura y cortes, en formato A1.</p><p class="acc"><button type="button" class="bt" data-abre="pv">Ver en grande</button><a class="bt cl" href="pdf/Paneles_VORTICE.pdf" target="_blank" rel="noopener">Abrir PDF, 5,2 MB</a></p></div><div class="lam a1" id="pv"><button type="button" data-g="v/01.webp"><img style="--r:.706" src="v/01m.webp" alt="Panel A1 de VÓRTICE, 1" width="760" height="1076" loading="lazy" decoding="async"></button><button type="button" data-g="v/02.webp"><img style="--r:.706" src="v/02m.webp" alt="Panel A1 de VÓRTICE, 2" width="760" height="1076" loading="lazy" decoding="async"></button></div></section>
+
+<section id="wayra" class="abre vo ya arena" data-g="wayra"><h2 class="vh">Casa Wayra</h2><svg class="ti" viewBox="76 -1518 18345 1563" aria-hidden="true"><path d="M1395 -858Q1381 -995 1298 -1067Q1215 -1139 1071 -1139Q887 -1139 790 -1036Q692 -933 692 -739Q692 -546 790 -444Q887 -342 1071 -342Q1204 -342 1286 -402Q1367 -463 1393 -582H2054Q2009 -275 1760 -118Q1510 39 1071 39Q578 39 327 -158Q76 -354 76 -739Q76 -1125 327 -1322Q578 -1518 1071 -1518Q1531 -1518 1783 -1348Q2035 -1177 2050 -858Z M2807 -510H3174L2996 -1030ZM2005 0 2646 -1479H3373L3971 0H3350L3301 -145H2672L2619 0Z M3942 -450 4636 -451Q4644 -391 4711 -358Q4778 -326 4894 -326Q5010 -326 5068 -352Q5125 -379 5125 -432Q5125 -479 5075 -508Q5025 -536 4921 -549L4493 -602Q4227 -634 4093 -745Q3958 -856 3958 -1042Q3958 -1290 4162 -1404Q4365 -1518 4810 -1518Q5272 -1518 5497 -1404Q5722 -1290 5740 -1049H5074Q5063 -1119 4990 -1154Q4917 -1190 4785 -1190Q4689 -1190 4634 -1164Q4579 -1137 4579 -1092Q4579 -1050 4622 -1028Q4664 -1006 4798 -987L5320 -913Q5565 -878 5686 -770Q5807 -663 5807 -481Q5807 -209 5565 -82Q5323 45 4802 45Q4388 45 4167 -83Q3945 -211 3942 -450Z M6579 -510H6946L6768 -1030ZM5777 0 6418 -1479H7145L7743 0H7122L7073 -145H6444L6391 0Z  M8965 0 8459 -1479H9076L9332 -446L9606 -1479H10079L10356 -446L10597 -1479H11216L10708 0H10085L9835 -956L9581 0Z M11795 -510H12162L11984 -1030ZM10993 0 11634 -1479H12361L12959 0H12338L12289 -145H11660L11607 0Z M13421 0V-418L12772 -1479H13446L13712 -870L13995 -1479H14654L13995 -418V0Z M15813 -1479Q16006 -1479 16122 -1460Q16238 -1442 16303 -1403Q16386 -1354 16430 -1272Q16473 -1189 16473 -1081Q16473 -950 16408 -850Q16343 -751 16229 -707Q16327 -666 16367 -606Q16406 -545 16413 -392Q16414 -375 16415 -345Q16429 -55 16493 -23V0H15856Q15827 -47 15824 -182Q15822 -261 15817 -304Q15808 -385 15763 -418Q15717 -451 15610 -451H15268V0H14687V-1479ZM15268 -840H15602Q15733 -840 15787 -871Q15840 -902 15840 -975Q15840 -1047 15790 -1076Q15739 -1104 15588 -1104H15268Z M17257 -510H17624L17446 -1030ZM16455 0 17096 -1479H17823L18421 0H17800L17751 -145H17122L17069 0Z"/></svg><img src="i/ya.webp" alt="Casa Wayra sobre dados de concreto, con techo de teja y muros de quincha" width="2400" height="1216" class="fig" loading=lazy decoding=async>
+<div class="txt"><p>Vivienda dúplex de quincha para La Merced, donde caen unos 2000 mm de lluvia al año. La casa se separa del suelo 1,05 m, se cubre con aleros amplios y deja pasar el viento, <b>wayra</b> en quechua.</p><dl><dt>Lugar</dt><dd>La Merced, Chanchamayo, Junín</dd><dt>Área</dt><dd>60 m² en un lote de 116 m²</dd><dt>Curso</dt><dd>Taller de Construcción 2, 2026-II</dd></dl></div>
+<div class="txt"><dl><dt>Cátedra</dt><dd>Helda Del Castillo Dextre, Juan Alejandro Pisconte Vargas</dd><dt>Equipo</dt><dd>Alisson Huaroto, Grecia Shuan, Ivana Valer, Luis Fernando Torres, Fabrizio Diaz</dd><dt>Mi parte</dt><dd>Modelado BIM, contexto urbano y gráficas</dd></dl></div></section>
+
+<section class="pz" data-g="wayra"><div class="des"><div><h2>Desarma la casa</h2><ul><li><b>Cubierta</b>Teja andina a 35° y paneles solares</li><li><b>Tijerales</b>Eucalipto, con aleros amplios</li><li><b>Muros de quincha</b>Caña, barro y revoque, 12 cm</li><li><b>Pórticos y entrepiso</b>Eucalipto, 0,20 × 0,20 m</li><li><b>Dados de concreto</b>Alejan la madera del suelo</li></ul><input id="desarma" type="range" min="0" max="100" value="0" aria-label="Separar los sistemas de la casa"></div>
+<div class="to" style="--h:47.4%"><img src="i/cap_DADOS.webp" alt="Dados de concreto" style="--z:0"><img src="i/cap_PORTICO.webp" alt="Pórticos y entrepiso" style="--z:11.35"><img src="i/cap_MURO.webp" alt="Muros de quincha" style="--z:59.1"><img src="i/cap_TIJERAL.webp" alt="Tijerales" style="--z:89.6"><img src="i/cap_TEJA.webp" alt="Cubierta de teja" style="--z:111.1"></div></div></section>
+
+<section class="pz arena" data-g="wayra"><div class="cab"><h2>Una doble altura une los dos niveles y saca el aire caliente</h2></div><div class="tres"><div><img src="i/y_corte.webp" alt="Corte de la casa" width="1600" height="1312" loading=lazy decoding=async><b>Corte</b></div><div><img src="i/y_n1.webp" alt="Primer nivel de la casa" width="1100" height="946" loading=lazy decoding=async><b>Primer nivel, +1,05</b><p>Sala, comedor, cocina y baño.</p></div><div><img src="i/y_n2.webp" alt="Segundo nivel de la casa" width="1100" height="946" loading=lazy decoding=async><b>Segundo nivel, +4,00</b><p>Dormitorio, estudio y baño.</p></div></div></section>
+
+<section class="pz" data-g="wayra"><div class="cab"><h2>Entrepiso y escalera</h2></div><div class="det"><img src="i/d_entrepiso.webp" alt="Detalle del encuentro de muro de quincha, viga y entrepiso" width="1700" height="1589" loading=lazy decoding=async><img src="i/d_escalera.webp" alt="Isometría de la escalera de madera" width="1700" height="1588" loading=lazy decoding=async></div></section>
+
+<section class="fotos" data-g="wayra" aria-label="Maqueta física del equipo"><img src="i/mq_conjunto.webp" alt="Maqueta con muros de quincha" width="1200" height="1600" loading=lazy decoding=async><img src="i/mq_nucleo.webp" alt="Núcleo de ladrillo de la maqueta" width="1200" height="1600" loading=lazy decoding=async><img src="i/mq_portico.webp" alt="Armado de un pórtico" width="1200" height="1600" loading=lazy decoding=async><img src="i/mq_base.webp" alt="Dados de la cimentación" width="1200" height="1313" loading=lazy decoding=async></section>
+
+<section data-g="wayra" style="padding-block:clamp(52px,6vw,100px)"><div class="cab con" style="padding-inline:var(--m)"><div><h2>19 láminas de detalles constructivos</h2><p>Expediente en A2 hecho con el equipo en Taller de Construcción 2.</p></div><p class="acc"><a class="bt" href="pdf/Detalles_Casa_Wayra.pdf" target="_blank" rel="noopener">Abrir PDF, 4,3 MB</a></p></div><div class="pista lam a2" tabindex="0" aria-label="Láminas de detalles constructivos"><button type="button" data-g="d/01.webp"><img style="--r:1.414" src="d/01m.webp" alt="Lámina de detalle L-01" width="1000" height="707" loading="lazy" decoding="async"></button><button type="button" data-g="d/02.webp"><img style="--r:1.414" src="d/02m.webp" alt="Lámina de detalle L-02" width="1000" height="707" loading="lazy" decoding="async"></button><button type="button" data-g="d/03.webp"><img style="--r:1.414" src="d/03m.webp" alt="Lámina de detalle L-03" width="1000" height="707" loading="lazy" decoding="async"></button><button type="button" data-g="d/04.webp"><img style="--r:1.414" src="d/04m.webp" alt="Lámina de detalle L-04" width="1000" height="707" loading="lazy" decoding="async"></button><button type="button" data-g="d/05.webp"><img style="--r:1.414" src="d/05m.webp" alt="Lámina de detalle L-05" width="1000" height="707" loading="lazy" decoding="async"></button><button type="button" data-g="d/06.webp"><img style="--r:1.414" src="d/06m.webp" alt="Lámina de detalle L-06" width="1000" height="707" loading="lazy" decoding="async"></button><button type="button" data-g="d/07.webp"><img style="--r:1.414" src="d/07m.webp" alt="Lámina de detalle L-07" width="1000" height="707" loading="lazy" decoding="async"></button><button type="button" data-g="d/08.webp"><img style="--r:1.414" src="d/08m.webp" alt="Lámina de detalle L-08" width="1000" height="707" loading="lazy" decoding="async"></button><button type="button" data-g="d/09.webp"><img style="--r:1.414" src="d/09m.webp" alt="Lámina de detalle L-09" width="1000" height="707" loading="lazy" decoding="async"></button><button type="button" data-g="d/10.webp"><img style="--r:1.414" src="d/10m.webp" alt="Lámina de detalle L-10" width="1000" height="707" loading="lazy" decoding="async"></button><button type="button" data-g="d/11.webp"><img style="--r:1.414" src="d/11m.webp" alt="Lámina de detalle L-11" width="1000" height="707" loading="lazy" decoding="async"></button><button type="button" data-g="d/12.webp"><img style="--r:1.414" src="d/12m.webp" alt="Lámina de detalle L-12" width="1000" height="707" loading="lazy" decoding="async"></button><button type="button" data-g="d/13.webp"><img style="--r:1.414" src="d/13m.webp" alt="Lámina de detalle L-13" width="1000" height="707" loading="lazy" decoding="async"></button><button type="button" data-g="d/14.webp"><img style="--r:1.414" src="d/14m.webp" alt="Lámina de detalle L-14" width="1000" height="707" loading="lazy" decoding="async"></button><button type="button" data-g="d/15.webp"><img style="--r:1.414" src="d/15m.webp" alt="Lámina de detalle L-15" width="1000" height="707" loading="lazy" decoding="async"></button><button type="button" data-g="d/16.webp"><img style="--r:1.414" src="d/16m.webp" alt="Lámina de detalle L-16" width="1000" height="707" loading="lazy" decoding="async"></button><button type="button" data-g="d/17.webp"><img style="--r:1.414" src="d/17m.webp" alt="Lámina de detalle L-17" width="1000" height="707" loading="lazy" decoding="async"></button><button type="button" data-g="d/18.webp"><img style="--r:1.414" src="d/18m.webp" alt="Lámina de detalle L-18" width="1000" height="707" loading="lazy" decoding="async"></button><button type="button" data-g="d/19.webp"><img style="--r:1.414" src="d/19m.webp" alt="Lámina de detalle L-19" width="1000" height="707" loading="lazy" decoding="async"></button></div></section>
+
+<section id="laminas" class="arena" data-g="laminas" style="padding-block:clamp(52px,6vw,100px)"><div class="cab con" style="padding-inline:var(--m)"><div><h2>Portafolio completo, 22 láminas</h2><p>Toca una lámina para verla en grande.</p></div><p class="acc"><a class="bt" href="pdf/Portafolio_Fabrizio_Diaz.pdf" target="_blank" rel="noopener">Portafolio en PDF, 9,2 MB</a><a class="bt cl" href="pdf/CV_Fabrizio_Diaz_Espinoza.pdf" target="_blank" rel="noopener">CV en PDF, 2,8 MB</a></p></div><div class="pista lam" tabindex="0" aria-label="Láminas del portafolio"><button type="button" data-g="n/01.webp"><img style="--r:2" src="n/01m.webp" alt="Lámina 1: Portada" width="1200" height="600" loading="lazy" decoding="async"></button><button type="button" data-g="n/02.webp"><img style="--r:2" src="n/02m.webp" alt="Lámina 2: Índice con los tres proyectos a la misma escala" width="1200" height="600" loading="lazy" decoding="async"></button><button type="button" data-g="n/03.webp"><img style="--r:2" src="n/03m.webp" alt="Lámina 3: Re-Activa Wiese, apertura" width="1200" height="600" loading="lazy" decoding="async"></button><button type="button" data-g="n/04.webp"><img style="--r:2" src="n/04m.webp" alt="Lámina 4: Croquis del equipo" width="1200" height="600" loading="lazy" decoding="async"></button><button type="button" data-g="n/05.webp"><img style="--r:2" src="n/05m.webp" alt="Lámina 5: Hoy y propuesta" width="1200" height="600" loading="lazy" decoding="async"></button><button type="button" data-g="n/06.webp"><img style="--r:2" src="n/06m.webp" alt="Lámina 6: Ocho niveles" width="1200" height="600" loading="lazy" decoding="async"></button><button type="button" data-g="n/07.webp"><img style="--r:2" src="n/07m.webp" alt="Lámina 7: Planta del primer nivel" width="1200" height="600" loading="lazy" decoding="async"></button><button type="button" data-g="n/08.webp"><img style="--r:2" src="n/08m.webp" alt="Lámina 8: Corte longitudinal" width="1200" height="600" loading="lazy" decoding="async"></button><button type="button" data-g="n/09.webp"><img style="--r:2" src="n/09m.webp" alt="Lámina 9: Corte transversal y detalle de fachada" width="1200" height="600" loading="lazy" decoding="async"></button><button type="button" data-g="n/10.webp"><img style="--r:2" src="n/10m.webp" alt="Lámina 10: Fotomontaje de la esquina" width="1200" height="600" loading="lazy" decoding="async"></button><button type="button" data-g="n/11.webp"><img style="--r:2" src="n/11m.webp" alt="Lámina 11: VÓRTICE, apertura" width="1200" height="600" loading="lazy" decoding="async"></button><button type="button" data-g="n/12.webp"><img style="--r:2" src="n/12m.webp" alt="Lámina 12: Emplazamiento" width="1200" height="600" loading="lazy" decoding="async"></button><button type="button" data-g="n/13.webp"><img style="--r:2" src="n/13m.webp" alt="Lámina 13: Tres niveles" width="1200" height="600" loading="lazy" decoding="async"></button><button type="button" data-g="n/14.webp"><img style="--r:2" src="n/14m.webp" alt="Lámina 14: Corte por la biblioteca y la plaza" width="1200" height="600" loading="lazy" decoding="async"></button><button type="button" data-g="n/15.webp"><img style="--r:2" src="n/15m.webp" alt="Lámina 15: Estructura" width="1200" height="600" loading="lazy" decoding="async"></button><button type="button" data-g="n/16.webp"><img style="--r:2" src="n/16m.webp" alt="Lámina 16: Renders de la plaza" width="1200" height="600" loading="lazy" decoding="async"></button><button type="button" data-g="n/17.webp"><img style="--r:2" src="n/17m.webp" alt="Lámina 17: Casa Wayra, apertura" width="1200" height="600" loading="lazy" decoding="async"></button><button type="button" data-g="n/18.webp"><img style="--r:2" src="n/18m.webp" alt="Lámina 18: Despiece, alero y cimentación" width="1200" height="600" loading="lazy" decoding="async"></button><button type="button" data-g="n/19.webp"><img style="--r:2" src="n/19m.webp" alt="Lámina 19: Corte y plantas" width="1200" height="600" loading="lazy" decoding="async"></button><button type="button" data-g="n/20.webp"><img style="--r:2" src="n/20m.webp" alt="Lámina 20: Entrepiso y escalera" width="1200" height="600" loading="lazy" decoding="async"></button><button type="button" data-g="n/21.webp"><img style="--r:2" src="n/21m.webp" alt="Lámina 21: Maqueta" width="1200" height="600" loading="lazy" decoding="async"></button><button type="button" data-g="n/22.webp"><img style="--r:2" src="n/22m.webp" alt="Lámina 22: Contacto" width="1200" height="600" loading="lazy" decoding="async"></button></div></section>
+</main>
+<footer id="contacto" class="rojo" data-g="contacto"><div class="txt"><p>Fabrizio Matias Alejandro Diaz Espinoza</p><a href="mailto:Mtiasqq77@gmail.com">Mtiasqq77@gmail.com</a><a href="https://wa.me/51947387980">+51 947 387 980 (WhatsApp)</a><span>Lima, Perú</span><p class="acc"><a class="bt cr" href="pdf/Portafolio_Fabrizio_Diaz.pdf" target="_blank" rel="noopener">Portafolio en PDF, 9,2 MB</a><a class="bt li" href="pdf/CV_Fabrizio_Diaz_Espinoza.pdf" target="_blank" rel="noopener">CV en PDF, 2,8 MB</a></p></div><img src="i/cierre.webp" alt="Celosías rojas de Re-Activa Wiese vistas de cerca" width="1800" height="1388" loading=lazy decoding=async></footer>
+<nav class="guia" aria-label="Secciones"></nav>
+<dialog aria-label="Lámina ampliada"><div class="caja"><img alt=""></div><nav><button data-d="-1" aria-label="Anterior">←</button><output></output><button data-d="1" aria-label="Siguiente">→</button><button data-z>Acercar</button><button data-x>Cerrar</button></nav></dialog>
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],lim=(v,a,b)=>Math.min(b,Math.max(a,v)),quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const alVer=(el,f,o={threshold:.35})=>{const io=new IntersectionObserver(e=>{if(e.some(x=>x.isIntersecting)){io.disconnect();f()}},o);io.observe(el)};
+const anima=(ms,f)=>{const t0=performance.now(),p=t=>{const k=lim((t-t0)/ms,0,1);f(1-(1-k)**3);if(k<1)requestAnimationFrame(p)};requestAnimationFrame(p)};
+
+/* al abrir con #proyecto: caer exacto y sin recorrer toda la pagina; despues, desplazamiento suave */
+{let mueve=0;['wheel','touchstart','keydown','pointerdown'].forEach(e=>addEventListener(e,()=>mueve=1,{once:true,passive:true}));const cae=()=>{const h=location.hash.length>1&&document.getElementById(location.hash.slice(1));if(h&&!mueve)h.scrollIntoView()};
+cae();document.fonts.ready.then(cae);const fin=()=>{cae();setTimeout(()=>{cae();document.documentElement.classList.add('sua')},120)};document.readyState==='complete'?fin():addEventListener('load',fin)}
+
+/* de hoy a la propuesta: las tiras se abren segun cuanto se baja */
+{const s=$('.antes'),c=$('canvas',s),x=c.getContext('2d'),A=$('.ia',s),B=$('.ib',s),rot=$('.rot',s),B2=$$('.tog button',s),bar=$$('.pro s',s),baja=$('.baja',s);let a=0,pint=-1;
+document.documentElement.classList.add('js');
+const mide=()=>{const d=Math.min(devicePixelRatio||1,2);c.width=Math.round(c.clientWidth*d);c.height=Math.round(c.clientHeight*d);pint=-1;dib()};
+const cub=(m,W,H)=>{const k=Math.max(W/m.naturalWidth,H/m.naturalHeight);return[k,(W-m.naturalWidth*k)*.46]};
+const dib=()=>{if(!A.naturalWidth||!B.naturalWidth||!c.width||Math.abs(a-pint)<.0008)return;pint=a;const W=c.width,H=c.height,[ka,oa]=cub(A,W,H),[kb,ob]=cub(B,W,H);
+x.drawImage(A,oa,0,A.naturalWidth*ka,A.naturalHeight*ka);
+if(a>=.999){x.drawImage(B,ob,0,B.naturalWidth*kb,B.naturalHeight*kb);return}
+const n=Math.max(11,Math.round(c.clientWidth/46)),p=W/n;for(let i=0;i<n;i++){let t=lim(a*1.9-i/n*.9,0,1);t=t*t*(3-2*t);if(t<=0)continue;const w=p*t,X=i*p;x.drawImage(B,(X-ob)/kb,0,w/kb,H/kb,X,0,w,H);if(t<.995){x.fillStyle=`rgba(29,10,11,${.55*(1-t)+.12})`;x.fillRect(X+w-3,0,3,H)}}};
+const pon=v=>{a=v;dib();const e=v>.5?1:0;rot.dataset.e=e;B2.forEach((b,i)=>b.setAttribute('aria-pressed',i===e));bar.forEach((b,i)=>b.classList.toggle('on',v*bar.length>i+.4));baja.classList.toggle('no',v>.06);c.setAttribute('aria-label',e?'La esquina con el proyecto: cuatro niveles nuevos con celosías rojas':'La esquina hoy: el supermercado')};
+const lee=()=>{if(quieto)return;const r=s.getBoundingClientRect(),q=lim(-r.top/(r.height-innerHeight),0,1);pon(lim((q-.10)/.56,0,1))};
+let f=0;addEventListener('scroll',()=>{if(!f){f=1;requestAnimationFrame(()=>{f=0;lee()})}},{passive:true});addEventListener('resize',()=>{mide();lee()});
+B2.forEach((b,i)=>b.onclick=()=>quieto?pon(i):scrollTo({top:scrollY+s.getBoundingClientRect().top+(s.offsetHeight-innerHeight)*(i?.82:.03),behavior:'smooth'}));
+[A,B].forEach(m=>m.complete&&m.naturalWidth?0:m.addEventListener('load',()=>{pint=-1;dib()}));mide();pon(0);lee()}
+
+/* ascensor: un nivel a la vez */
+{const N=[["A", "Azotea", "+26,40", "Plaza de eventos, huerto urbano, café-bar, jardín de hamacas y solárium.", "Azotea"], ["6", "Sexto nivel", "+22,40", "Aulas de teoría musical, composición y arte, sala de exposición y estudio de edición.", "6"], ["5", "Quinto nivel", "+18,40", "Talleres de dibujo y pintura, grabado, maquetas y artesanía, y estudio digital.", "5"], ["4", "Cuarto nivel", "+14,40", "Segundo piso de la biblioteca y del coworking, con cafetería.", "4"], ["3", "Tercer nivel", "+10,40", "Auditorio multifuncional, biblioteca, zona infantil y coworking, donde antes había autos.", "3"], ["2", "Segundo nivel", "+5,40", "Tiendas, galería de arte, gimnasio y sala de música alrededor de dos vacíos.", "2"], ["1", "Primer nivel", "+0,40", "Hall, restaurante, cafetería, bar, librería y florería, abiertos a Jr. Cusco.", "1"], ["S", "Sótano", "−3,60", "Stage bar con escenario, estacionamiento, bicicletas y cuartos técnicos.", "Sótano"]],a=$('.asc'),v=$('.vis',a),q=$('.que',a),bot=$('.bot',a);
+const im=N.map(n=>{const i=new Image();i.alt='Axonometría: '+n[1];i.dataset.src=`i/piso_${n[0]}.webp`;i.width=1500;i.height=900;v.append(i);return i});
+const carga=i=>{if(!im[i].src)im[i].src=im[i].dataset.src};
+const ir=i=>{carga(i);im.forEach((m,j)=>m.classList.toggle('on',j===i));$$('button',bot).forEach((b,j)=>b.setAttribute('aria-pressed',j===i));q.textContent=N[i][3]};
+N.forEach((n,i)=>{const b=document.createElement('button');b.type='button';const s=document.createElement('span'),t=document.createElement('span');s.textContent=innerWidth<861?n[4]:n[1];t.textContent=n[2];b.append(s,t);b.setAttribute('aria-label',n[1]+', '+n[2]);b.onclick=()=>ir(i);b.onpointerenter=()=>carga(i);bot.append(b)});
+bot.addEventListener('keydown',e=>{const d={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];if(!d)return;e.preventDefault();const B=$$('button',bot),k=lim(B.indexOf(document.activeElement)+d,0,B.length-1);B[k].focus();ir(k)});
+alVer(a,()=>{ir(4);setTimeout(()=>im.forEach((_,i)=>carga(i)),900)},{rootMargin:'300px'})}
+
+/* corte: en el celular empieza en el auditorio */
+{const p=$('.pan'),i=$('img',p),f=()=>{p.scrollLeft=(p.scrollWidth-p.clientWidth)*.42};i.complete?f():i.addEventListener('load',f)}
+
+/* maqueta giratoria */
+$$('.giro').forEach(g=>{const n=+g.dataset.n,c=$('canvas',g),x=c.getContext('2d'),r=$('input',g.parentNode),F=[];let k=+g.dataset.i||0,ini=null;const arco='arco'in g.dataset,val=v=>arco?lim(v,0,n-1):v;
+const pinta=()=>{const m=F[arco?Math.round(k):Math.round(k+n*9)%n];if(!m||!m.complete||!m.naturalWidth)return;const R=c.clientWidth/c.clientHeight,W=m.naturalWidth,H=m.naturalHeight;c.width=Math.min(W,Math.round(c.clientWidth*devicePixelRatio));c.height=Math.round(c.width/R);let sw=W,sh=W/R;if(sh>H){sh=H;sw=H*R}x.clearRect(0,0,c.width,c.height);x.drawImage(m,(W-sw)/2,(H-sh)/2,sw,sh,0,0,c.width,c.height)};
+alVer(g,()=>{const pri=new Image();pri.onload=()=>{pinta();for(let j=0;j<n;j++)if(!F[j]){F[j]=new Image();F[j].onload=()=>(arco?Math.round(k):Math.round(k+n*9)%n)===j&&pinta();F[j].src=`i/${g.dataset.f}/${String(j).padStart(2,'0')}.webp`}
+if(!quieto)setTimeout(()=>{let de=k;ini===null&&anima(2600,t=>{if(ini===null){k=val(de+t*n*(arco?.62:.22));r.value=(k%n+n)%n;pinta()}})},900)};const j=Math.round(k)%n;F[j]=pri;pri.src=`i/${g.dataset.f}/${String(j).padStart(2,'0')}.webp`},{rootMargin:'400px'});
+g.addEventListener('pointerdown',e=>{ini=[e.clientX,k];g.setPointerCapture(e.pointerId)});
+g.addEventListener('pointermove',e=>{if(!ini||!e.buttons)return;k=val(ini[1]-(e.clientX-ini[0])/g.clientWidth*n*.75);r.value=(k%n+n)%n;pinta()});
+r.max=n-1;r.value=k;r.addEventListener('input',()=>{ini=ini||[0,0];k=+r.value;pinta()});
+new ResizeObserver(pinta).observe(c)});
+
+/* despiece de la casa */
+{const t=$('.des .to'),r=$('#desarma');let tocado=false;const pon=v=>{t.style.setProperty('--t',v);r.value=v*100};r.addEventListener('input',()=>{tocado=true;pon(r.value/100)});
+alVer(t,()=>quieto?pon(1):setTimeout(()=>!tocado&&anima(1700,k=>!tocado&&pon(k)),300),{threshold:.6})}
+
+/* pistas con flechas y laminas ampliadas */
+const flecha=d=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="${d<0?'M15 4 7 12l8 8':'m9 4 8 8-8 8'}"/></svg>`;
+$$('.pista').forEach(p=>{const m=document.createElement('div');m.className='mandos';const H=[...p.children],o=document.createElement('output');let i=0;
+const act=()=>{const x=p.scrollLeft;i=H.reduce((a,h,j)=>Math.abs(h.offsetLeft-p.offsetLeft-x)<Math.abs(H[a].offsetLeft-p.offsetLeft-x)?j:a,0);if(p.scrollLeft+p.clientWidth>=p.scrollWidth-4)i=H.length-1;o.textContent=`${i+1} de ${H.length}`};
+for(const d of[-1,1]){const b=document.createElement('button');b.type='button';b.setAttribute('aria-label',d<0?'Anterior':'Siguiente');b.innerHTML=flecha(d);b.onclick=()=>{const h=H[lim(i+d,0,H.length-1)];p.scrollTo({left:h.offsetLeft-p.offsetLeft-parseFloat(getComputedStyle(p).paddingLeft)+0,behavior:quieto?'auto':'smooth'})};m.append(b)}
+m.append(o);p.after(m);p.addEventListener('scroll',()=>requestAnimationFrame(act),{passive:true});act()});
+{const d=$('dialog'),im=$('img',d),out=$('output',d);let L=[],i=0;const ver=k=>{i=(k+L.length)%L.length;d.classList.remove('zoom');$('[data-z]',d).textContent='Acercar';im.src=L[i].dataset.g;im.alt=$('img',L[i]).alt;out.textContent=`${i+1} de ${L.length}`};
+$$('.lam').forEach(p=>{const B=$$('button',p);B.forEach((b,j)=>b.onclick=()=>{L=B;ver(j);d.showModal()})});
+$$('[data-abre]').forEach(b=>b.onclick=()=>{L=$$('#'+b.dataset.abre+' button');ver(0);d.showModal()});
+d.addEventListener('click',e=>{const b=e.target.closest('button');if(b?.dataset.d)ver(i+ +b.dataset.d);else if(b&&'x'in b.dataset)d.close();else if((b&&'z'in b.dataset)||e.target===im)$('[data-z]',d).textContent=d.classList.toggle('zoom')?'Alejar':'Acercar'});
+d.addEventListener('keydown',e=>{if(e.key==='ArrowRight')ver(i+1);if(e.key==='ArrowLeft')ver(i-1)})}
+
+/* guia de lineas */
+{const g=$('.guia'),G=[['wiese','Wiese'],['vortice','VÓRTICE'],['wayra','Wayra'],['laminas','Láminas'],['contacto','Contacto']],S=$$('[data-g]');
+G.forEach(([id,t])=>{const a=document.createElement('a'),i=document.createElement('i');a.href='#'+id;S.filter(s=>s.dataset.g===id).forEach(s=>{const l=document.createElement('s');s.linea=l;i.append(l)});a.append(i,t);g.append(a)});
+let lista=false;const act=()=>{lista=false;const m=innerHeight*.5;let on=null;for(const s of S)if(s.getBoundingClientRect().top<=m)on=s;S.forEach(s=>s.linea?.classList.toggle('on',s===on));g.classList.toggle('ver',scrollY>innerHeight*.6)};
+addEventListener('scroll',()=>{if(!lista){lista=true;requestAnimationFrame(act)}},{passive:true});addEventListener('resize',act);act()}
+}
+</script></body></html>
