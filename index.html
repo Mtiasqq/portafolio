@@ -52,7 +52,7 @@ dt{opacity:.9}
 @media(hover:hover) and (pointer:fine){.bt:hover{background:var(--ti);border-color:var(--ti)}.bt.cl:hover,.bt.cr:hover,.bt.li:hover{color:var(--cr)}.maq a:hover img{transform:translateY(-8px)}}
 .maq{display:grid;grid-template-columns:1.62fr 1.32fr .78fr;grid-template-rows:auto auto;gap:0 2.4vw;background:linear-gradient(#0000 0 15%,var(--du) 15%);margin-top:clamp(30px,4vw,64px);padding:0 var(--m) clamp(28px,3.4vw,54px)}
 .maq a{display:grid;grid-row:span 2;grid-template-rows:subgrid;text-decoration:none}.maq img{align-self:end;width:100%;height:auto;transition:transform .35s var(--s)}
-.maq .ti{display:block;height:clamp(17px,1.72vw,31px);width:auto;max-width:100%;fill:var(--ro);margin:22px 0 10px}
+.maq{--t:clamp(17px,1.72vw,31px);--mt:22px}.maq .ti{display:block;height:var(--t);width:auto;max-width:100%;fill:var(--ro);margin:var(--mt) 0 10px}.maq a:nth-child(2) .ti{height:calc(var(--t)*1.269);margin-top:calc(var(--mt) - var(--t)*.273)}
 .maq p{font-size:clamp(15px,1.12vw,18px);line-height:1.42}.maq em{display:inline-block;font-style:normal;font-weight:700;background:var(--ro);color:var(--cr);padding:4px 10px;margin-top:8px}
 
 /* de hoy a la propuesta, a pantalla completa */
@@ -185,7 +185,7 @@ dialog nav button{min-width:54px;height:48px;padding:0 16px;border:0;background:
 dialog output{min-width:74px;text-align:center;font-variant-numeric:tabular-nums}
 
 @media(max-width:860px){
-.acc{margin-top:20px}.maq{grid-template-columns:minmax(0,1fr);grid-template-rows:none;background:var(--du);padding-top:10px;gap:34px}.maq a{display:block}.maq a:last-child img{width:62%}.maq a:nth-child(2) img{width:88%}.maq .ti{height:22px;margin-top:14px}
+.acc{margin-top:20px}.maq{grid-template-columns:minmax(0,1fr);grid-template-rows:none;background:var(--du);padding-top:10px;gap:34px}.maq a{display:block}.maq a:last-child img{width:62%}.maq a:nth-child(2) img{width:88%}.maq{--t:22px;--mt:14px}
 .antes{height:300svh}.rot{bottom:calc(54px + env(safe-area-inset-bottom));padding:18px var(--m) 20px}.rot h2{font-size:38px}.pro{margin:12px 0 10px}.baja{top:14px;font-size:15px}
 .docu{grid-template-columns:minmax(0,1fr)}.docu .lam.a1{justify-content:flex-start}
 #portada{height:auto;min-height:0}#portada .ti,#portada .cap{display:none}#portada .mov{display:block;width:100%;height:auto}
