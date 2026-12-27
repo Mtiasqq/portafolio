@@ -62,7 +62,7 @@ dt{opacity:.9}
 .js .pin>img{opacity:0}
 .rot{position:absolute;left:0;bottom:0;width:min(620px,100%);padding:26px var(--m) 28px;background:var(--ti);color:var(--cr);transition:background .45s}
 .rot[data-e="1"]{background:var(--ro)}
-.rot .cam{display:grid}.rot .cam>*{grid-area:1/1;transition:opacity .28s,transform .5s var(--s)}
+.rot .cam{display:grid}.rot .cam>*{grid-area:1/1;transition:opacity .13s,transform .5s var(--s)}.rot[data-e="0"] .cam>:first-child,.rot[data-e="1"] .cam>:last-child{transition:opacity .22s .13s,transform .5s var(--s) .05s}
 .rot[data-e="0"] .cam>:last-child{opacity:0;transform:translateY(16px)}.rot[data-e="1"] .cam>:first-child{opacity:0;transform:translateY(-16px)}
 .rot h2{font-size:clamp(36px,4.5vw,74px);line-height:1;font-weight:850;font-stretch:112%;letter-spacing:-.022em}
 .rot .cam p{margin-top:12px;font-size:clamp(16px,1.25vw,19px);line-height:1.42}
@@ -186,7 +186,7 @@ dialog output{min-width:74px;text-align:center;font-variant-numeric:tabular-nums
 
 @media(max-width:860px){
 .acc{margin-top:20px}.maq{grid-template-columns:minmax(0,1fr);grid-template-rows:none;background:var(--du);padding-top:10px;gap:34px}.maq a{display:block}.maq a:last-child img{width:62%}.maq a:nth-child(2) img{width:88%}.maq{--t:22px;--mt:14px}
-.antes{height:300svh}.rot{bottom:calc(54px + env(safe-area-inset-bottom));padding:18px var(--m) 20px}.rot h2{font-size:38px}.pro{margin:12px 0 10px}.baja{top:14px;font-size:15px}
+.antes{height:300svh}.rot{bottom:calc(48px + env(safe-area-inset-bottom));padding:18px var(--m) 25px}.rot h2{font-size:38px}.pro{margin:12px 0 10px}.baja{top:14px;font-size:15px}
 .docu{grid-template-columns:minmax(0,1fr)}.docu .lam.a1{justify-content:flex-start}
 #portada{height:auto;min-height:0}#portada .ti,#portada .cap{display:none}#portada .mov{display:block;width:100%;height:auto}
 #portada p,#portada p+p{position:static;text-align:left;padding:16px var(--m) 0}#portada p+p{padding:2px var(--m) 24px;opacity:.9}
@@ -208,6 +208,8 @@ dialog output{min-width:74px;text-align:center;font-variant-numeric:tabular-nums
 #contacto{grid-template-columns:minmax(0,1fr)}#contacto img{height:96vw;order:-1}#contacto .txt{padding-top:34px}
 .guia{left:0;right:0;bottom:0;justify-content:space-between;padding-bottom:env(safe-area-inset-bottom)}.guia a{padding:8px 0 9px;flex:1;text-align:center;font-size:13.5px}.guia i{justify-content:center;gap:3px}
 }
+/* celular acostado: el rotulo pasa a ser una franja y deja ver el edificio */
+@media(max-height:520px){.rot{width:100%;padding:9px var(--m) 13px;display:flex;align-items:center;justify-content:space-between;gap:18px}.rot h2{font-size:25px}.rot .cam p,.pro{display:none}.baja{top:10px;padding:7px 13px;font-size:14px}}
 @media(prefers-reduced-motion:reduce){.antes{height:100svh}.baja{display:none}html.sua{scroll-behavior:auto}*,*::before{transition:none!important}}
 </style></head><body>
 <header id="portada" data-g="inicio">
